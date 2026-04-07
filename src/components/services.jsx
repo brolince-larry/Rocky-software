@@ -14,7 +14,7 @@ import Ai from '../assets/gellary/ai.png';
 const services = [
     {
         title: "Enterprise Web Systems",
-        desc: "We engineer high-availability web ecosystems using React, Next.js, and robust Laravel backends.",
+        desc: "We engineer high-availability web ecosystems using React, Next.js, and robust Laravel backends. Securing your system 99% from Unauthorized access.",
         icon: <Globe size={28} />,
         img: enterprise,
         tag: "Scalable"
