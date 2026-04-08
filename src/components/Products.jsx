@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { CheckCircle2, Cpu } from "lucide-react"; // Changed from CheckCircle to CheckCircle2
+import { CheckCircle2, Cpu } from "lucide-react";
 
 import posImage from '../assets/gellary/pos.png';
 import smsImage from '../assets/gellary/sms.png';
@@ -41,10 +41,14 @@ const Products = () => {
                         >
                             <div className="relative group">
                                 <div className="absolute -inset-4 bg-blue-600/10 rounded-[3rem] blur-2xl group-hover:bg-blue-600/20 transition duration-1000"></div>
+                                {/* OPTIMIZED IMAGE TAG */}
                                 <img
                                     src={posImage}
                                     alt="POS System"
-                                    className="relative rounded-[2.5rem] shadow-2xl border border-white hover:scale-[1.02] transition-transform duration-500"
+                                    loading="lazy"
+                                    decoding="async"
+                                    className="relative rounded-[2.5rem] shadow-2xl border border-white hover:scale-[1.02] transition-transform duration-500 bg-slate-200"
+                                    style={{ aspectRatio: '16/10', objectFit: 'cover' }}
                                 />
                             </div>
                         </motion.div>
@@ -93,7 +97,10 @@ const Products = () => {
                                 <img
                                     src={smsImage}
                                     alt="Bulk SMS"
-                                    className="relative rounded-[2.5rem] shadow-2xl border border-white hover:scale-[1.02] transition-transform duration-500"
+                                    loading="lazy"
+                                    decoding="async"
+                                    className="relative rounded-[2.5rem] shadow-2xl border border-white hover:scale-[1.02] transition-transform duration-500 bg-slate-200"
+                                    style={{ aspectRatio: '16/10', objectFit: 'cover' }}
                                 />
                             </div>
                         </motion.div>
@@ -134,7 +141,10 @@ const Products = () => {
                             <img
                                 src={mailImage}
                                 alt="Mail Express"
-                                className="rounded-[2.5rem] shadow-2xl hover:rotate-2 transition-transform duration-500"
+                                loading="lazy"
+                                decoding="async"
+                                className="rounded-[2.5rem] shadow-2xl hover:rotate-2 transition-transform duration-500 bg-slate-200"
+                                style={{ aspectRatio: '16/10', objectFit: 'cover' }}
                             />
                         </motion.div>
 
