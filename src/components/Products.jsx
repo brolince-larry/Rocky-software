@@ -2,9 +2,9 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { CheckCircle2, Cpu } from "lucide-react";
 
-import posImage from '../assets/gellary/pos.png';
-import smsImage from '../assets/gellary/sms.png';
-import mailImage from '../assets/gellary/email.jpeg';
+import posImage from '../assets/gellary/pos.jpg';
+import smsImage from '../assets/gellary/sms.jpg';
+import mailImage from '../assets/gellary/email.jpg';
 
 const fadeInUp = {
     hidden: { opacity: 0, y: 40 },

@@ -3,10 +3,10 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ShieldCheck, Zap, CheckCircle2, Globe, ArrowRight } from 'lucide-react';
 
 // Using optimized imports - Vite Image Optimizer will handle these
-import PAYMENT from '../assets/gellary/payment.png';
-import paypalLogo from '../assets/gellary/paypal.png';
-import visaLogo from '../assets/gellary/visa.png';
-import mpesaLogo from '../assets/gellary/mpesa.png';
+import PAYMENT from '../assets/gellary/payment.jpg';
+import paypalLogo from '../assets/gellary/paypal.jpg';
+import visaLogo from '../assets/gellary/visa.jpg';
+import mpesaLogo from '../assets/gellary/mpesa.jpg';
 
 const logos = [
     { id: 1, src: mpesaLogo, alt: "M-Pesa", color: "text-emerald-600", accent: "bg-emerald-50" },

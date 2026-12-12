@@ -1,17 +1,17 @@
 import React from 'react';
-import { motion } from 'framer-motion';
+import {motion} from 'framer-motion';
 import {
     Globe, Monitor, Smartphone,
     BrainCircuit, BarChart3, ShieldCheck, ArrowUpRight
 } from 'lucide-react';
 
 // Optimized imports (Assuming you are using the Vite Image Optimizer)
-import enterprise from '../assets/gellary/enterprise.png';
-import data from '../assets/gellary/data.png';
-import mobile from '../assets/gellary/mobile.png';
-import secure from '../assets/gellary/secure.png';
-import ui from '../assets/gellary/ui.png';
-import Ai from '../assets/gellary/ai.png';
+import enterprise from '../assets/gellary/enterprise.jpg';
+import data from '../assets/gellary/data.jpg';
+import mobile from '../assets/gellary/mobile.jpg';
+import secure from '../assets/gellary/secure.jpg';
+import ui from '../assets/gellary/ui.jpg';
+import Ai from '../assets/gellary/ai.jpg';
 
 const services = [
     {
